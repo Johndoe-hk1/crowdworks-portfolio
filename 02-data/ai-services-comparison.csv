@@ -1,0 +1,16 @@
+id,service_name,provider,offering_type,plan_name,monthly_price_usd,monthly_price_jpy,api_input_usd_per_1m,api_output_usd_per_1m,training_optout,supports_text,supports_image,supports_audio,supports_video,primary_model,strength,source_url,survey_date
+A01,Claude,Anthropic,チャットUI/API/コーディング支援,Pro,20.00,3100,5.00,25.00,可,Y,Y,Y,,Claude Opus 4.7,コーディング・エージェント・複雑な文書作成と分析向け,https://claude.com/pricing,2026-05-25
+A02,ChatGPT,OpenAI,チャットUI/API/その他,Plus,20.00,3100,5.00,30.00,可,Y,Y,Y,,GPT-5.5,コーディングと専門業務向けのフロンティアモデルを利用可能,https://help.openai.com/en/articles/6950777-chatgpt-plus,2026-05-25
+A03,Gemini app,Google LLC,チャットUI/API/Google製品連携,不明,不明,不明,2.00,12.00,可,Y,Y,Y,Y,Gemini 3.1 Pro Preview,マルチモーダル理解とエージェント機能とコーディング用途向け,https://ai.google.dev/gemini-api/docs/pricing,2026-05-25
+A04,Microsoft Copilot,Microsoft,チャットUI/Microsoft 365統合,Microsoft 365 Personal,9.99,1548,不明,不明,可,Y,Y,Y,Y,不明,Word/Excel/PowerPoint/Outlook等でAI支援を利用可能,https://www.microsoft.com/en-us/microsoft-365-copilot/pricing/individuals,2026-05-25
+A05,Perplexity Pro,Perplexity AI Inc.,チャットUI/API/検索,Pro,20.00,3100,3.00,15.00,可,Y,Y,,,Sonar Pro,Web検索に基づく引用付き回答と複数ソース比較に対応,https://docs.perplexity.ai/docs/getting-started/pricing,2026-05-25
+A06,Codex,OpenAI,IDE統合/CLI/Web/コーディングエージェント,ChatGPT Plus含有,20.00,3100,不明,不明,可,Y,Y,,,GPT-5.5/GPT-5.3-Codex,コードの作成・レビュー・出荷を支援するAIエージェント,https://help.openai.com/en/articles/11369540-codex-in-chatgpt-faq,2026-05-25
+A07,DeepSeek,Hangzhou DeepSeek AI Co. Ltd.,チャットUI/API/アプリ,Free,0.00,0,0.435,0.87,不明,Y,,,,DeepSeek-V4-Pro,Thinking mode・tool calls・1M contextに対応,https://api-docs.deepseek.com/quick_start/pricing,2026-05-25
+A08,Le Chat,Mistral AI,チャットUI/API/コーディング支援,Pro,14.99,2323,0.50,1.50,プランによる,Y,Y,Y,,Mistral Large 3,会話・調査・コーディング・画像生成を扱えるマルチモーダルサービス,https://mistral.ai/pricing,2026-05-25
+A09,Grok,xAI,チャットUI/API/アプリ/CLI,SuperGrok,30.00,4650,1.25,2.50,可,Y,Y,Y,Y,grok-4.3,1M context・推論・tool callingに対応する旗艦モデル,https://x.ai/pricing,2026-05-25
+A10,Llama,Meta,オープンウェイト/API,不明,不明,不明,不明,不明,可,Y,Y,,,Llama 4 Scout / Llama 4 Maverick,オープンウェイトで画像とテキスト理解に対応するマルチモーダルモデル,https://ai.meta.com/llama/get-started/,2026-05-25
+A11,Gemma,Google,オープンウェイト/ローカル実行/API連携可,不明,不明,不明,不明,不明,不明,Y,Y,Y,,Gemma 4,軽量なオープンモデルでテキスト・画像・音声入力と多言語に対応,https://ai.google.dev/gemma/docs,2026-05-25
+A12,Command A+,Cohere Inc.,API/プライベート導入,不明,不明,不明,2.50,10.00,可,Y,Y,,,Command A+,推論・マルチモーダル・多言語・エージェント用途を統合したモデル,https://docs.cohere.com/docs/models,2026-05-25
+A13,NotebookLM,Google,チャットUI/リサーチ支援,不明,不明,不明,不明,不明,可,Y,Y,Y,Y,不明,アップロード資料を根拠に引用付き回答や音声概要等を生成,https://support.google.com/notebooklm/answer/16164461,2026-05-25
+A14,GitHub Copilot,GitHub Inc.,IDE統合/CLI/GitHub.com,Copilot Pro,10.00,1550,不明,不明,可,Y,Y,,,複数モデル対応,コード補完・Chat・agent mode・code review・cloud agentを提供,https://github.com/features/copilot/plans,2026-05-25
+A15,Cursor,Anysphere Inc.,IDE統合/Agent/CLI/Cloud Agents,Pro,20.00,3100,不明,不明,可,Y,Y,,,Composer 2.5,長時間のコーディングタスクと複雑な指示処理に対応するAIコードエディタ,https://cursor.com/pricing,2026-05-25

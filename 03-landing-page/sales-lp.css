@@ -1,0 +1,727 @@
+/* =============================================
+   sales-lp.css — HARA 商品セールスLP
+   PASTOR/AIDA 構成・ウェルネス系カラー
+============================================= */
+
+/* ===== Custom Properties ===== */
+:root {
+  --green-dark:   #2D6A4F;
+  --green-mid:    #40916C;
+  --green-light:  #B7E4C7;
+  --green-pale:   #F0FAF4;
+  --brown-warm:   #6B4C3B;
+  --cream:        #FEFAF4;
+  --text:         #1A1A1A;
+  --text-muted:   #555;
+  --border:       #D8EDDE;
+  --radius:       10px;
+  --container-w:  860px;
+  --shadow-sm:    0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md:    0 6px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* ===== Reset ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans",
+               "Noto Sans JP", "Yu Gothic UI", sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.8;
+  font-size: 16px;
+}
+h1, h2, h3 { line-height: 1.45; margin: 0 0 1em; }
+p { margin: 0 0 1em; }
+ul { padding: 0; margin: 0; list-style: none; }
+a { color: var(--green-dark); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ===== Container ===== */
+.container {
+  max-width: var(--container-w);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: .75em 2em;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity .2s, transform .15s;
+  text-align: center;
+}
+.btn:hover { opacity: .88; transform: translateY(-1px); text-decoration: none; }
+.btn-primary {
+  background: var(--green-mid);
+  color: #fff;
+}
+.btn-secondary {
+  background: transparent;
+  color: var(--green-dark);
+  border: 2px solid var(--green-mid);
+}
+.btn-large {
+  padding: 1em 2.5em;
+  font-size: 1.1rem;
+}
+
+/* ===== Section Commons ===== */
+section { padding: 4.5rem 0; }
+section h2 {
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  color: var(--green-dark);
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+/* =============================================
+   1. HERO（ファーストビュー）
+============================================= */
+.hero {
+  background: url('hero-bg.jpg') center / cover no-repeat;
+  position: relative;
+  text-align: center;
+  padding: 5rem 0 4rem;
+}
+/* 写真の上に薄い白オーバーレイ → テキスト可読性を確保 */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.58);
+  z-index: 0;
+}
+.hero .container {
+  position: relative;
+  z-index: 1;
+}
+.hero-eyebrow {
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--green-mid);
+  letter-spacing: .08em;
+  margin-bottom: .5rem;
+}
+.hero h1 {
+  font-size: clamp(1.8rem, 5vw, 2.8rem);
+  color: var(--green-dark);
+  margin-bottom: .75em;
+}
+.hero-sub {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 560px;
+  margin: 0 auto 2rem;
+}
+.hero-note {
+  font-size: .85rem;
+  color: var(--text-muted);
+  margin-top: .75rem;
+}
+
+/* =============================================
+   2. 悩みセクション
+============================================= */
+.worries {
+  background: #fff;
+}
+.worry-list {
+  display: grid;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+.worry-list li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--green-pale);
+  border-left: 4px solid var(--green-mid);
+  border-radius: var(--radius);
+  padding: .9rem 1.2rem;
+}
+.worry-list li p {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.worry-icon { font-size: 1.4rem; flex-shrink: 0; }
+.worries-note {
+  text-align: center;
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+.worries-note strong { color: var(--green-dark); }
+
+/* =============================================
+   3. 教育パート
+============================================= */
+.education {
+  background: url('section-bg.jpg') center / cover no-repeat;
+  position: relative;
+}
+.education::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(240, 250, 244, 0.82);
+  z-index: 0;
+}
+.education .container {
+  position: relative;
+  z-index: 1;
+}
+.education h2 { margin-bottom: 2rem; }
+.edu-body {
+  max-width: 640px;
+  margin: 0 auto;
+}
+.edu-body p { color: var(--text-muted); }
+.edu-highlight {
+  background: #fff;
+  border-left: 4px solid var(--green-mid);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.5rem;
+  color: var(--text) !important;
+  font-size: 1.05rem;
+}
+.edu-highlight strong { color: var(--green-dark); }
+
+/* =============================================
+   4. 商品紹介
+============================================= */
+.product {
+  /* contain = 画像全体を縮小して収める（トリミングなし・引きの見え方）      */
+  /* var(--green-pale) = 画像の周囲の余白を埋めるベースカラー               */
+  background: var(--green-pale) url('sapuri.jpg') center / contain no-repeat;
+  position: relative;
+  text-align: center;
+}
+/* オーバーレイを薄くして画像をくっきり見せる */
+.product::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.52);
+  z-index: 0;
+}
+.product .container {
+  position: relative;
+  z-index: 1;
+}
+.product-label {
+  font-size: .85rem;
+  font-weight: 700;
+  color: var(--green-mid);
+  letter-spacing: .1em;
+  margin-bottom: .25rem;
+}
+.product-lead {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  max-width: 560px;
+  margin: 0 auto 2.5rem;
+}
+.product-lead strong { color: var(--green-dark); }
+.product-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+.pf-card {
+  background: var(--green-pale);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  text-align: left;
+}
+.pf-card h3 {
+  font-size: 1rem;
+  color: var(--green-dark);
+  margin-bottom: .5rem;
+}
+.pf-card p {
+  font-size: .9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* =============================================
+   5. ベネフィット
+============================================= */
+.benefits {
+  background: url('section-bg.jpg') center / cover no-repeat;
+  position: relative;
+}
+.benefits::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(240, 250, 244, 0.78);
+  z-index: 0;
+}
+.benefits .container {
+  position: relative;
+  z-index: 1;
+}
+.benefit-list {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.benefit-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 1.2rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+.benefit-num {
+  font-size: 1.3rem;
+  font-weight: 900;
+  color: var(--green-light);
+  flex-shrink: 0;
+  line-height: 1;
+  margin-top: .1em;
+}
+.benefit-list strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--green-dark);
+  margin-bottom: .25em;
+}
+.benefit-list p {
+  font-size: .9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* =============================================
+   6. お客様の声
+============================================= */
+.voices {
+  background: #fff;
+}
+.voice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+.voice-card {
+  background: var(--green-pale);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+.voice-stars {
+  color: #F6C90E;
+  font-size: 1rem;
+}
+.voice-card blockquote {
+  margin: 0;
+  font-size: .95rem;
+  color: var(--text);
+  line-height: 1.7;
+  font-style: normal;
+}
+.voice-card footer {
+  font-size: .85rem;
+  color: var(--text-muted);
+}
+.voice-card footer strong {
+  display: block;
+  color: var(--green-dark);
+}
+.voice-profile { font-size: .8rem; }
+.voice-note {
+  text-align: center;
+  font-size: .8rem;
+  color: #aaa;
+  margin: 0;
+}
+
+/* =============================================
+   7. 価格と保証
+============================================= */
+.pricing {
+  background: url('section-bg.jpg') center / cover no-repeat;
+  position: relative;
+}
+.pricing::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(240, 250, 244, 0.80);
+  z-index: 0;
+}
+.pricing .container {
+  position: relative;
+  z-index: 1;
+}
+.pricing-wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+.price-card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 2rem;
+  border: 2px solid var(--border);
+  position: relative;
+  text-align: center;
+}
+.price-card.featured {
+  border-color: var(--green-mid);
+  box-shadow: var(--shadow-md);
+}
+.price-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--green-mid);
+  color: #fff;
+  font-size: .8rem;
+  font-weight: 700;
+  padding: .25em 1em;
+  border-radius: 50px;
+}
+.price-card h3 {
+  font-size: 1.1rem;
+  color: var(--green-dark);
+  margin-bottom: 1rem;
+}
+.price-main { margin-bottom: .25rem; }
+.price-num {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--green-dark);
+}
+.price-unit {
+  font-size: .9rem;
+  color: var(--text-muted);
+}
+.price-regular {
+  font-size: .85rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+.price-regular strong { color: #C0392B; }
+.price-list {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+.price-list li {
+  font-size: .9rem;
+  color: var(--text-muted);
+  padding: .3em 0;
+  border-bottom: 1px solid var(--border);
+}
+.price-list li::before {
+  content: "✓ ";
+  color: var(--green-mid);
+  font-weight: 700;
+}
+
+.guarantee {
+  background: #fff;
+  border: 2px dashed var(--green-mid);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto;
+}
+.guarantee h3 {
+  font-size: 1.15rem;
+  color: var(--green-dark);
+  margin-bottom: .75rem;
+}
+.guarantee p {
+  font-size: .95rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* =============================================
+   8. FAQ
+============================================= */
+.faq { background: #fff; }
+.faq-list {
+  max-width: 680px;
+  margin: 0 auto;
+  display: grid;
+  gap: .75rem;
+}
+.faq-list details {
+  background: var(--green-pale);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.faq-list summary {
+  padding: 1.1rem 1.4rem;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--green-dark);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.faq-list summary::after {
+  content: "＋";
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-left: 1rem;
+}
+.faq-list details[open] summary::after { content: "－"; }
+.faq-list details p {
+  padding: 0 1.4rem 1.2rem;
+  font-size: .95rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* =============================================
+   9. 最後の一押し + CTA
+============================================= */
+.final-cta {
+  background: linear-gradient(160deg, var(--green-dark) 0%, var(--green-mid) 100%);
+  color: #fff;
+  text-align: center;
+  padding: 5rem 0;
+}
+.final-eyebrow {
+  font-size: .9rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  opacity: .8;
+  margin-bottom: .5rem;
+}
+.final-cta h2 {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+.final-body {
+  font-size: 1.05rem;
+  opacity: .9;
+  max-width: 520px;
+  margin: 0 auto 2.5rem;
+}
+.final-actions .btn-primary {
+  background: #fff;
+  color: var(--green-dark);
+  font-size: 1.15rem;
+  padding: 1.1em 2.8em;
+}
+.final-note {
+  font-size: .85rem;
+  opacity: .75;
+  margin-top: .75rem;
+}
+
+/* =============================================
+   z-index 調整 — 背景オーバーレイを持つセクション内の
+   カード・リストが前面に来るよう保証
+============================================= */
+.education .edu-body,
+.benefits .benefit-list,
+.pricing .pricing-wrap,
+.pricing .guarantee {
+  position: relative;
+  z-index: 1;
+}
+
+/* =============================================
+   架空サンプル注記バナー
+============================================= */
+.sample-notice {
+  background: #FFF3CD;
+  color: #856404;
+  border-bottom: 2px solid #FFEAA7;
+  text-align: center;
+  padding: .75rem 1.5rem;
+  font-size: .85rem;
+  line-height: 1.5;
+}
+
+/* =============================================
+   hero-note-sub（定期条件の小文字）
+============================================= */
+.hero-note-sub {
+  display: block;
+  font-size: .8rem;
+  margin-top: .2rem;
+  opacity: .85;
+}
+
+/* =============================================
+   商品カテゴリ注記
+============================================= */
+.product-category {
+  font-size: .82rem;
+  color: var(--text-muted);
+  background: rgba(255,255,255,.7);
+  border-left: 3px solid var(--green-mid);
+  padding: .5rem 1rem;
+  border-radius: 4px;
+  max-width: 560px;
+  margin: -1.5rem auto 2.5rem;
+}
+
+/* =============================================
+   ベネフィット免責表示
+============================================= */
+.benefits-disclaimer {
+  text-align: center;
+  font-size: .8rem;
+  color: var(--text-muted);
+  margin-top: 1.25rem;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =============================================
+   voice-note（上部配置版）
+============================================= */
+.voice-note-top {
+  background: #FFF8E1;
+  border: 1px solid #FFD54F;
+  border-radius: 6px;
+  padding: .65rem 1.2rem;
+  font-size: .85rem;
+  color: #5D4037;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* =============================================
+   定期購入条件ボックス
+============================================= */
+.price-terms {
+  background: var(--green-pale);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+  text-align: left;
+}
+.price-terms h4 {
+  font-size: .82rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin: 0 0 .5rem;
+}
+.price-terms ul { list-style: none; padding: 0; }
+.price-terms li {
+  font-size: .82rem;
+  color: var(--text-muted);
+  padding: .2rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.price-terms li:last-child { border-bottom: none; }
+.price-terms li::before { content: "・ "; }
+
+/* =============================================
+   CTAボタン下の条件再掲
+============================================= */
+.price-cta-note {
+  font-size: .78rem;
+  color: var(--text-muted);
+  margin-top: .6rem;
+  line-height: 1.6;
+}
+
+/* =============================================
+   最終CTAの条件テキスト
+============================================= */
+.final-note-terms {
+  font-size: .78rem;
+  opacity: .7;
+  margin-top: .2rem;
+}
+
+/* =============================================
+   10. 特定商取引法に基づく表記
+============================================= */
+.tokushoho { background: #fff; }
+.tokushoho-note {
+  font-size: .82rem;
+  color: #856404;
+  background: #FFF3CD;
+  border: 1px solid #FFEAA7;
+  border-radius: 6px;
+  padding: .6rem 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+.tokushoho-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.tokushoho-table th,
+.tokushoho-table td {
+  border: 1px solid var(--border);
+  padding: .7rem 1rem;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.6;
+}
+.tokushoho-table th {
+  background: var(--green-pale);
+  color: var(--green-dark);
+  font-weight: 600;
+  white-space: nowrap;
+  width: 30%;
+}
+.tokushoho-table td { color: var(--text-muted); }
+@media (max-width: 600px) {
+  .tokushoho-table th { width: auto; white-space: normal; }
+  .tokushoho-table th,
+  .tokushoho-table td { display: block; width: 100%; }
+  .tokushoho-table tr { display: block; margin-bottom: .5rem; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+  .tokushoho-table th,
+  .tokushoho-table td { border: none; border-bottom: 1px solid var(--border); }
+  .tokushoho-table td:last-child { border-bottom: none; }
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  background: var(--green-dark);
+  color: rgba(255,255,255,.55);
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: .8rem;
+}
+
+/* =============================================
+   Responsive
+============================================= */
+@media (max-width: 600px) {
+  section { padding: 3rem 0; }
+  .hero { padding: 3.5rem 0 3rem; }
+  .product-features { grid-template-columns: 1fr; }
+  .pricing-wrap { grid-template-columns: 1fr; }
+  .voice-grid { grid-template-columns: 1fr; }
+}
